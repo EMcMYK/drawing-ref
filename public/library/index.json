@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-11-28",
   "categories": [
     {
       "id": "animals",
@@ -9,22 +9,22 @@
     {
       "id": "plants",
       "label": "Plants and flowers",
-      "count": 945
+      "count": 964
     },
     {
       "id": "sculpture",
       "label": "Sculpture and figure",
-      "count": 840
+      "count": 854
     },
     {
       "id": "objects",
       "label": "Objects and vases",
-      "count": 540
+      "count": 549
     },
     {
       "id": "machines",
       "label": "Aircraft, spacecraft and machines",
-      "count": 726
+      "count": 738
     },
     {
       "id": "architecture",
@@ -34,12 +34,12 @@
     {
       "id": "weapons-armor",
       "label": "Weapons and armor",
-      "count": 943
+      "count": 963
     },
     {
       "id": "instruments",
       "label": "Musical instruments",
-      "count": 883
+      "count": 905
     }
   ]
 }
