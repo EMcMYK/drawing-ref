@@ -385,18 +385,31 @@ button.danger {
   color: #efede9;
 }
 
+/* The picture always fits the space above the controls, whatever its
+   shape. A flex item's height is definite, so the image's max-height: 100%
+   resolves (inside a grid's auto row it didn't, and tall images spilled
+   over the controls). */
 .viewer-stage {
-  flex: 1;
+  flex: 1 1 0;
   min-height: 0;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 16px;
+  overflow: hidden;
 }
 
 .viewer-stage img {
+  display: block;
+  min-width: 0;
+  min-height: 0;
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
+}
+
+.viewer-info {
+  flex: none;
 }
 
 .viewer-info {
