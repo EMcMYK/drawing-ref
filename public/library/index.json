@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "categories": [
     {
       "id": "animals",
@@ -19,12 +19,12 @@
     {
       "id": "objects",
       "label": "Objects and vases",
-      "count": 724
+      "count": 733
     },
     {
       "id": "machines",
       "label": "Aircraft, spacecraft and machines",
-      "count": 979
+      "count": 991
     },
     {
       "id": "architecture",
