@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "categories": [
     {
       "id": "animals",
@@ -19,7 +19,7 @@
     {
       "id": "objects",
       "label": "Objects and vases",
-      "count": 832
+      "count": 841
     },
     {
       "id": "machines",
@@ -29,7 +29,7 @@
     {
       "id": "architecture",
       "label": "Architecture",
-      "count": 453
+      "count": 454
     },
     {
       "id": "weapons-armor",
